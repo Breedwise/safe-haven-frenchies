@@ -102,7 +102,7 @@
 <script>
 (function(){
   // TODO: after Austin provisions the Safe Haven kennel, replace the key below with its real kos_live_ key.
-  var API='https://jrfdufemonjhafqyacge.supabase.co/functions/v1/kennel-os-api?key=kos_live_REPLACE_WITH_SAFE_HAVEN_KEY&resource=puppies';
+  var API='https://jrfdufemonjhafqyacge.supabase.co/functions/v1/kennel-os-api?key=kos_pk_6e66cb6fdaf44e1089621a457cc5cc3f&resource=puppies';
   var grid=document.getElementById('pupgrid');
   function money(n){ if(n==null||n==='') return 'Inquire'; var v=Number(n); return isNaN(v)?'Inquire':'$'+v.toLocaleString('en-US'); }
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }

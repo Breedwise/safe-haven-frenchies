@@ -59,7 +59,7 @@
   var form = document.getElementById('inqForm');
   if (form) {
     // TODO: after Austin provisions the Safe Haven kennel, replace the key below with its real kos_live_ key.
-    var KOS = 'https://jrfdufemonjhafqyacge.supabase.co/functions/v1/kennel-os-api?key=kos_live_REPLACE_WITH_SAFE_HAVEN_KEY';
+    var KOS = 'https://jrfdufemonjhafqyacge.supabase.co/functions/v1/kennel-os-api?key=kos_pk_6e66cb6fdaf44e1089621a457cc5cc3f';
     var OPTIN = 'https://xhjdowbnqcsvhtcccuqx.supabase.co/functions/v1/masterclass-optin';
     var OWNER_EMAIL = 'hello@safehavenfrenchies.com'; // TODO: confirm Adam & Kayden's real inbox
     form.addEventListener('submit', function (e) {
