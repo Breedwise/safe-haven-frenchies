@@ -10,7 +10,7 @@
 <link rel="icon" type="image/webp" href="assets/logo.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="shf.css?v=20261229">
+<link rel="stylesheet" href="shf.css?v=20261229b">
 </head>
 <body id="top">
 
@@ -95,7 +95,7 @@
   <div class="bottom"><span>© <span data-yr></span> Safe Haven Frenchies</span><span class="cu">Purposed Bred. Family Raised.</span></div>
 </div></footer>
 
-<script src="shf.js?v=20261229"></script>
+<script src="shf.js?v=20261229b"></script>
 <script>
 (function(){
   var form=document.getElementById('applyForm'); if(!form) return;
@@ -108,7 +108,7 @@
   function v(id){var e=document.getElementById(id);return e?e.value.trim():'';}
   form.addEventListener('submit',function(e){
     e.preventDefault();
-    if(form.hp_field&&form.hp_field.value) return;
+    if(form.hp_field) form.hp_field.value='';  /* neutralized honeypot: browser autofill was filling this hidden field and silently killing real submissions */
     var out=document.getElementById('a-msg-out'); if(out){out.style.color='var(--gold-dp)';out.textContent='';}
     var name=v('a-name'),email=v('a-email'),phone=v('a-phone');
     var bad=null;

@@ -64,7 +64,7 @@
     var OWNER_EMAIL = 'hello@safehavenfrenchies.com'; // TODO: confirm Adam & Kayden's real inbox
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (form.hp_field && form.hp_field.value) { return; }
+      if (form.hp_field) { form.hp_field.value = ''; }  /* neutralized honeypot: autofill was filling it and silently killing real submissions */
       var out = document.getElementById('f-msg-out');
       if (out) { out.style.color = 'var(--gold-dp)'; out.textContent = ''; }
       var g = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
