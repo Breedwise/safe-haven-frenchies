@@ -128,7 +128,7 @@
     var message=lines.join('\n');
     var btn=document.getElementById('a-submit'); btn.disabled=true; btn.textContent='Submitting...';
     var done=function(){ var c=document.getElementById('formCard'); if(c) c.innerHTML='<div class="done"><div class="ic">✦</div><h3>Thank you, '+name.replace(/[<>&]/g,'')+'.</h3><p>Your application is in. We’ll review it and be in touch soon, usually within a day.</p></div>'; };
-    var toOptin=function(){ fetch(OPTIN,{method:'POST',headers:{'Content-Type':'application/json','apikey':'public'},body:JSON.stringify({name:name,email:email,phone:phone,source:'Safe Haven Frenchies Application',message:message,notes:message})})
+    var toOptin=function(){ fetch(OPTIN,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,email:email,phone:phone,source:'Safe Haven Frenchies Application',message:message,notes:message})})
       .then(function(r){return r.ok?r.json():Promise.reject(r);}).then(done)
       .catch(function(){ btn.disabled=false; btn.textContent='Submit Application →'; if(out){out.style.color='#b4563f';out.textContent='Something went wrong. Please email us directly.';} window.location.href='mailto:'+OWNER_EMAIL+'?subject='+encodeURIComponent('Puppy application: '+name)+'&body='+encodeURIComponent(message+'\n\n'+email+' · '+phone); }); };
     fetch(KOS,{method:'POST',headers:{'Content-Type':'application/json','apikey':'public'},body:JSON.stringify({name:name,email:email,phone:phone,message:message,source:'Puppy Application'})})

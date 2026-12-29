@@ -98,6 +98,13 @@ nav.site .in{max-width:var(--maxw);margin:0 auto;padding:13px 24px;display:flex;
 .philo .big{font-family:var(--display);font-weight:600;font-size:clamp(30px,4.8vw,52px);line-height:1.14}
 .philo .big .cu{font-weight:700}
 .philo p{color:var(--mid);font-size:16.5px;max-width:62ch;margin:24px auto 0;line-height:1.8}
+.founders{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(28px,5vw,66px);align-items:center}
+.founders .im{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 80px -46px rgba(74,58,34,.6)}
+.founders .im img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:5/6}
+.founders h2{font-family:var(--display);font-weight:600;font-size:clamp(28px,4vw,46px);line-height:1.12;margin-top:14px}
+.founders p{color:var(--mid);font-size:16.5px;line-height:1.82;margin-top:18px;max-width:54ch}
+.founders .sig{font-family:var(--display);font-style:italic;font-size:21px;color:var(--gold-dp);margin-top:22px}
+@media(max-width:760px){.founders{grid-template-columns:1fr;gap:26px}}
 .scripture{font-family:var(--display);font-style:italic;font-size:clamp(19px,2.6vw,26px);color:var(--sage-dp);max-width:50ch;margin:0 auto;line-height:1.5}
 .scripture cite{display:block;font-style:normal;font-family:var(--body);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-dp);margin-top:16px}
 /* feature cards */

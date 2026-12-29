@@ -81,7 +81,7 @@
           name.replace(/[<>&]/g, '') + '.</h3><p>Your inquiry is received. We will be in touch soon, usually within a day.</p></div>';
       };
       var toOptin = function () {
-        fetch(OPTIN, { method: 'POST', headers: { 'Content-Type': 'application/json', 'apikey': 'public' },
+        fetch(OPTIN, { method: 'POST', headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ name: name, email: email, phone: phone, source: 'Safe Haven Frenchies Inquiry', message: message, notes: message }) })
           .then(function (r) { return r.ok ? r.json() : Promise.reject(r); }).then(done)
           .catch(function () {
